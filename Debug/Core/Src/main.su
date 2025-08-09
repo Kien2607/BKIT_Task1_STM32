@@ -1,0 +1,6 @@
+../Core/Src/main.c:67:6:HAL_UARTEx_RxEventCallback	16	static
+../Core/Src/main.c:85:5:main	24	static
+../Core/Src/main.c:156:6:SystemClock_Config	88	static
+../Core/Src/main.c:199:6:LcdShowResult	24	static
+../Core/Src/main.c:218:6:TestLCD	24	static
+../Core/Src/main.c:231:6:Error_Handler	4	static,ignoring_inline_asm

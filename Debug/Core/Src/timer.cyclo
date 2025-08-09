@@ -1,0 +1,4 @@
+../Core/Src/timer.c:12:6:setTimer	1
+../Core/Src/timer.c:18:6:timerRun	4
+../Core/Src/timer.c:33:5:isFlag	2
+../Core/Src/timer.c:42:5:msToTick	1

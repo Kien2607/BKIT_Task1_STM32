@@ -1,0 +1,2 @@
+../Core/Src/crc16.c:45:10:crc16	32	static
+../Core/Src/crc16.c:62:6:crc_check	24	static

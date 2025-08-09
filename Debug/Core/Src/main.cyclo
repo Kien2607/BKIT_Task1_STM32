@@ -1,0 +1,6 @@
+../Core/Src/main.c:67:6:HAL_UARTEx_RxEventCallback	2
+../Core/Src/main.c:85:5:main	2
+../Core/Src/main.c:156:6:SystemClock_Config	3
+../Core/Src/main.c:199:6:LcdShowResult	3
+../Core/Src/main.c:218:6:TestLCD	1
+../Core/Src/main.c:231:6:Error_Handler	1

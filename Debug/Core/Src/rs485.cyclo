@@ -1,0 +1,4 @@
+../Core/Src/rs485.c:10:6:constructFrame	1
+../Core/Src/rs485.c:29:6:sendRequest	1
+../Core/Src/rs485.c:35:6:processRequest	1
+../Core/Src/rs485.c:43:9:validateFrame	3
