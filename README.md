@@ -1,0 +1,1 @@
+BKIT STM32 read SHTC3
